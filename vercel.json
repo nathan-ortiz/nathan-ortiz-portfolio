@@ -11,6 +11,11 @@
       "permanent": false
     },
     {
+      "source": "/christmas",
+      "destination": "/christmas/",
+      "permanent": false
+    },
+    {
       "source": "/build",
       "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeHkfXvzJlnsZrG_8wLWHZO8Df0P9AgauGKAB2BXIvsEolZLQ/viewform?usp=header",
       "permanent": false
@@ -37,6 +42,14 @@
     {
       "source": "/firuza/:path*",
       "destination": "https://firuza-birthday.vercel.app/firuza/:path*"
+    },
+    {
+      "source": "/christmas/",
+      "destination": "https://ortiz-christmas-world.vercel.app/christmas/"
+    },
+    {
+      "source": "/christmas/:path*",
+      "destination": "https://ortiz-christmas-world.vercel.app/christmas/:path*"
     }
   ]
 }
